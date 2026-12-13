@@ -1,0 +1,5 @@
+python-atlassian-python-api source: file-without-copyright-information
+python-atlassian-python-api source: no-debian-changes
+python-atlassian-python-api source: source-contains-prebuilt-windows-binary
+python-atlassian-python-api source: source-is-missing
+python-atlassian-python-api source: source-package-encodes-python-version
